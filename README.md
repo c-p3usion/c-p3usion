@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://clydih.straw.page">s𝗍rᥲᥕ⍴ᥲgᥱ</a>
   <span>$\color{#DB7F8E}{\textsf{◟꒰ა 𓂋 ໒꒱ .   }}$</span>
-  <a href="clydipeu.atabook.org">ᥲ𝗍ᥲᑲ᥆᥆k</a>
+  <a href="https://clydipeu.atabook.org/">ᥲ𝗍ᥲᑲ᥆᥆k</a>
 </p>
 
   <p align="center">   
