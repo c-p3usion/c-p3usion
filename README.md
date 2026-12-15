@@ -4,7 +4,4 @@
   
 
 
-$\color{#a2b9c3}{\textsf{HELLO}}$
-$\color{#5994a7}{\textsf{WELCOME}}$
-$\color{#3f667a}{\textsf{TO MY PROFILE}}$
 
