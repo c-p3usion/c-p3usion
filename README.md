@@ -9,9 +9,8 @@ $\color{#9DA3A4}{\textsf{𝒕𝒐 𝒂𝒘𝒂𝒊𝒕}}$
 $\color{#604D53}{\textsf{𝒚𝒐𝒖𝒓 𝒂𝒓𝒓𝒊𝒗𝒂𝒍."}}$
 
 <p align="center">
-  <span>$\color{#DB7F8E}{\textsf{◟꒰ა 𓂋 ໒꒱ .   }}$</span>
   <a href="https://clydih.straw.page">s𝗍rᥲᥕ⍴ᥲgᥱ</a>
-  ⊹ ࣪ ˖ ໒꒱
+  <span>$\color{#DB7F8E}{\textsf{◟꒰ა 𓂋 ໒꒱ .   }}$</span>
   <a href="clydipeu.atabook.org">ᥲ𝗍ᥲᑲ᥆᥆k</a>
 </p>
 
