@@ -35,7 +35,7 @@ $\color{#DB7F8E}{\textsf{"𝒏𝒐𝒘, 𝒈𝒐𝒐𝒅𝒏𝒊𝒈𝒉𝒕.."}
     </td> 
     <td width="60%" valign="middle">
 $\color{#9DA3A4}{\textsf{"𝒕𝒉𝒂𝒏𝒌 𝒚𝒐𝒖 ,𝒎𝒚 𝒍𝒂𝒅𝒚."}}$
-$\color{#604D53}{\textsf{"𝒃𝒆 𝒄𝒂𝒓𝒆𝒇𝒖𝒍 𝒐𝒇 𝒎𝒚 𝒉𝒆𝒂𝒓𝒕, 𝒘𝒐𝒏'𝒕 𝒚𝒐𝒖?"}}$
+$\color{#604D53}{\textsf{"𝒃𝒆 𝒄𝒂𝒓𝒆𝒇𝒖𝒍 𝒐𝒇 𝒎𝒚 𝒉𝒆𝒂𝒓𝒕,𝒘𝒐𝒏'𝒕 𝒚𝒐𝒖?"}}$
     </td>
   </tr>
 </table>
