@@ -37,3 +37,6 @@ $\color{#604D53}{\textsf{𝒚𝒐𝒖𝒓 𝒂𝒓𝒓𝒊𝒗𝒂𝒍."}}$
     </td>
   </tr>
 </table>
+
+<p align="center">
+$\color{#FFDBDA}{\textsf{Hi I'm @c-p3usion, I'm a friend of @xaoxly and we are part of @f1refist secret underground workers}}$
