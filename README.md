@@ -39,5 +39,5 @@ $\color{#604D53}{\textsf{𝒚𝒐𝒖𝒓 𝒂𝒓𝒓𝒊𝒗𝒂𝒍."}}$
 </table>
     
 <p align="center">
-Hi I'm <a href="https://github.com/c-p3usion"> @c-p3usion</a> Hi I'm @c-p3usion, I'm a friend of <a href="https://github.com/xaoxly"> @xaoxly</a> and we are part of <a href="https://github.com/f1refist"> @f1refist</a> secret underground workers
+Hi I'm <a href="https://github.com/c-p3usion"> @c-p3usion</a> ,I'm a friend of <a href="https://github.com/xaoxly"> @xaoxly</a> and we are part of <a href="https://github.com/f1refist"> @f1refist</a> secret underground workers
 
